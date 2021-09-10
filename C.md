@@ -1,12 +1,12 @@
-# vwsv d 
-* sdevsdvdv
-1. sdvsdd
-> sdvdsvdsdvds
-***
-sdvdsvdsvdv
-### svdsvdsv
+## 数据类型
+两个整数运算结果只能是整数 例：10/3*3=9  
+10和10.0在C中是完全不同的数  
+10.0是浮点数  
+当浮点数与整数放在一起运算时，C会将整数换算成浮点数，进行浮点数运算
 
-`
+### 身高英制换算
+
+```
 #include <stdio.h>
 
 int main()
@@ -21,4 +21,4 @@ int main()
 	printf("身高是%f米\n",
 			((foot + inch/12)*0.3048)); 
  } 
-`
+```
